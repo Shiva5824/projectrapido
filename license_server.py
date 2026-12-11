@@ -1,3 +1,4 @@
+import os
 import random
 import string
 import sqlite3
@@ -5,8 +6,8 @@ import requests
 from flask import Flask, request, jsonify, redirect
 
 # Configuration
-TELEGRAM_BOT_TOKEN = "9045564777:AAERa5-ijQbvlEU7cuZDCdkkPiH43tBcUN8"
-TELEGRAM_CHAT_ID = "6144082069"
+TELEGRAM_BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID = os.getenv("ADMIN_CHAT_ID", "")
 PAYMENT_GATEWAY_URL = "https://your-payment-gateway-link.com"  # e.g., Cashfree / Razorpay / UPI link
 APP_DEEP_LINK_SCHEME = "swayam://activate"
 
