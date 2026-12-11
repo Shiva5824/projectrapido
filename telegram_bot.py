@@ -1,11 +1,12 @@
+import os
 import sqlite3
 import random
 import string
 import requests
 import time
 
-BOT_TOKEN = "9045564777:AAERa5-ijQbvlEU7cuZDCdkkPiH43tBcUN8"
-ADMIN_CHAT_ID = "6144082069"
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID", "")
 API_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 def init_db():
